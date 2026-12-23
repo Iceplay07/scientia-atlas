@@ -1,0 +1,144 @@
+[
+  {
+    "file": "ruscibench_ru.parquet",
+    "repo": "mlsa-iai-msu-lab/ru_sci_bench",
+    "revision": "9401420f018a5cb7767c0263141ed6c8863f433b",
+    "path": "data/ru-00000-of-00001.parquet",
+    "bytes": 149013239,
+    "sha256": "22ef8ab2514c45bcc75d912887c6419e5102743d7db53a57026aa93cb7cc4559"
+  },
+  {
+    "file": "ruscibench_oecd_train.parquet",
+    "repo": "mlsa-iai-msu-lab/ru_sci_bench_mteb",
+    "revision": "b4de062efa0dc59434db4b089f76f46b9fe15eb9",
+    "path": "oecd_ru/train-00000-of-00001.parquet",
+    "bytes": 20615589,
+    "sha256": "18eafd5e74e02b23b8b67e68a1d3e42cff3e93d12ba90dfa33e3fc8ba6fa811d"
+  },
+  {
+    "file": "ruscibench_oecd_test.parquet",
+    "repo": "mlsa-iai-msu-lab/ru_sci_bench_mteb",
+    "revision": "b4de062efa0dc59434db4b089f76f46b9fe15eb9",
+    "path": "oecd_ru/test-00000-of-00001.parquet",
+    "bytes": 2390193,
+    "sha256": "8638ba719c3b481a4d5ab2128568d0b6bada1485e36e17ef470309367156e061"
+  },
+  {
+    "file": "ruscibench_year_train.parquet",
+    "repo": "mlsa-iai-msu-lab/ru_sci_bench_mteb",
+    "revision": "b4de062efa0dc59434db4b089f76f46b9fe15eb9",
+    "path": "yearpubl_ru/train-00000-of-00001.parquet",
+    "bytes": 127730285,
+    "sha256": "c1ee44985e9608aa777db9d43a6e9b8d074fc62ee8c1474f90a6a941cfb456c4"
+  },
+  {
+    "file": "ruscibench_year_test.parquet",
+    "repo": "mlsa-iai-msu-lab/ru_sci_bench_mteb",
+    "revision": "b4de062efa0dc59434db4b089f76f46b9fe15eb9",
+    "path": "yearpubl_ru/test-00000-of-00001.parquet",
+    "bytes": 14228417,
+    "sha256": "e25b34987442f4b5e9a0343893bd218d900d27c6efc3895a4bd404ee6d6a345e"
+  },
+  {
+    "file": "keyphrases_math_train.csv",
+    "repo": "aglazkova/keyphrase_extraction_russian",
+    "revision": "9bf46cd1d514f35e3358f56dcfd739f81cfdeb90",
+    "path": "math_train.csv",
+    "bytes": 8184761
+  },
+  {
+    "file": "keyphrases_math_test.csv",
+    "repo": "aglazkova/keyphrase_extraction_russian",
+    "revision": "9bf46cd1d514f35e3358f56dcfd739f81cfdeb90",
+    "path": "math_test.csv",
+    "bytes": 2442536
+  },
+  {
+    "file": "arxiv_ml_metadata.parquet",
+    "repo": "Vidushee/ArXiv-Papers-150K",
+    "revision": "b696e18f4a55e160bd2d01048ee58ce33d35245d",
+    "path": "metadata.parquet",
+    "bytes": 116645639,
+    "sha256": "04951467ea6c55cfea2edc8837b007d8dd817fceb82522cb02c94bb145f5ede5"
+  },
+  {
+    "file": "cs_recent/arxiv_bulk/2024.parquet",
+    "repo": "yufan/arxiv-metadata-2020-2026",
+    "revision": "3d43cc3bcdff1185753ade05b133a06bbdfde117",
+    "path": "Computer_Science/2024/0000.parquet",
+    "bytes": 97086739,
+    "sha256": "f428a03bf211151fa0bdd9e513a1fe499aad751033bcfa33eaf30578d2ae3ab1"
+  },
+  {
+    "file": "cs_recent/arxiv_bulk/2025.parquet",
+    "repo": "yufan/arxiv-metadata-2020-2026",
+    "revision": "3d43cc3bcdff1185753ade05b133a06bbdfde117",
+    "path": "Computer_Science/2025/0000.parquet",
+    "bytes": 121649499,
+    "sha256": "14af353876ab6a35aa58b782c40c2b86baaee4eacbd7575a6af32496135a0be5"
+  },
+  {
+    "file": "cs_recent/arxiv_bulk/2026.parquet",
+    "repo": "yufan/arxiv-metadata-2020-2026",
+    "revision": "3d43cc3bcdff1185753ade05b133a06bbdfde117",
+    "path": "Computer_Science/2026/0000.parquet",
+    "bytes": 167439099,
+    "sha256": "1e39449bbd91a51827ecf00925171c3d78764687e7ce8965722a8e2a0751c907"
+  },
+  {
+    "kind": "api",
+    "name": "OpenAlex Works",
+    "url": "https://api.openalex.org/works",
+    "script": "downloaders/download_cs_recent.py",
+    "output": "raw/cs_recent/openalex/"
+  },
+  {
+    "kind": "api",
+    "name": "Информатика и автоматизация",
+    "url": "https://ia.spcras.ru/index.php/sp/oai",
+    "script": "downloaders/download_informatics_oai.py",
+    "output": "raw/cs_recent/informatics_automation/"
+  },
+  {
+    "kind": "api",
+    "name": "OpenAlex Works для русскоязычного пополнения по ML",
+    "url": "https://api.openalex.org/works",
+    "script": "downloaders/download_ml_ru_openalex.py",
+    "output": "raw/ru_ml_recent/openalex/"
+  },
+  {
+    "kind": "api",
+    "name": "МФТИ по аффилиации в OpenAlex",
+    "url": "https://openalex.org/I153845743",
+    "script": "downloaders/download_ml_ru_openalex.py",
+    "output": "raw/ru_ml_recent/mfti_affiliation/"
+  },
+  {
+    "kind": "api",
+    "name": "КиберЛенинка в индексе репозиториев OpenAlex",
+    "url": "https://openalex.org/S4306401404",
+    "script": "downloaders/download_ml_ru_openalex.py",
+    "output": "raw/ru_ml_recent/cyberleninka/"
+  },
+  {
+    "kind": "archive",
+    "name": "Труды МФТИ",
+    "url": "https://sciup.org/trudy-mipt/issues",
+    "script": "downloaders/download_ml_ru_journals.py",
+    "output": "raw/ru_ml_recent/mfti/"
+  },
+  {
+    "kind": "archive",
+    "name": "Труды ИСП РАН через Math-Net",
+    "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=tisp&option_lang=rus",
+    "script": "downloaders/download_ml_ru_journals.py",
+    "output": "raw/ru_ml_recent/ispras/"
+  },
+  {
+    "kind": "archive",
+    "name": "Профильные журналы Math-Net",
+    "url": "https://www.mathnet.ru/ej.phtml",
+    "script": "downloaders/download_ml_ru_journals.py",
+    "output": "raw/ru_ml_recent/math_net/"
+  }
+]
